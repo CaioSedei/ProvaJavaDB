@@ -1,0 +1,10 @@
+COMO RODAR
+
+1. Inicie o MySQL Server.
+2. Em config.properties, coloque a senha do seu MySQL em db.password=
+3. Abra a pasta ProvaJavaDB (a que tem o pom.xml) no VS Code, aguarde o Maven
+   baixar o conector e execute src/Main.java.
+   Pelo terminal, nesta pasta: mvn clean compile exec:java
+
+O banco rinha_robos e a tabela são criados automaticamente.
+O script sql/criar_tabela.sql é opcional.
